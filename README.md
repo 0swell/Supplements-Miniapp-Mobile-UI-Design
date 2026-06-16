@@ -8,7 +8,8 @@ A mobile UI design project for a **supplement subscription app**, built entirely
 
 **Platform:** iPhone 14-15 Pro Max (430 × 932)  
 **Font:** Fira Sans  
-**Grid:** 4 columns · 24px gutter · 24px margin
+**Grid:** 4 columns · 24px gutter · 24px margin  
+**Color Palette:** [Wada Sanzo Colors — Combination #141](https://www.wada-sanzo-colors.com/combination/classic/141)
 
 ## Screens
 
@@ -35,6 +36,8 @@ Expanded view of a selected product showing a large product image, full ingredie
 
 A systematic design system was built before the screens, covering colors, typography, components, and grid specifications.
 
+📄 [View Design System (PDF)](design-system/SystemDesign.pdf)
+
 ### Colors
 
 Color palette inspired by **Sanzo Wada's Combination #141**, following the **60-30-10 rule**:
@@ -59,10 +62,6 @@ Color palette inspired by **Sanzo Wada's Combination #141**, following the **60-
 | Label | 14pt | Helper text |
 
 ### Components & Variants
-
-<img src="design-system/design-system-1.png" alt="Design System - Colors, Typography, Cards, Grid" />
-
-<img src="design-system/design-system-2.png" alt="Design System - Buttons, Inputs, Icons, Logo" />
 
 **Components built:**
 - **Buttons** — Small, Medium, Large (with/without icon variants)
@@ -89,7 +88,7 @@ Auto Layout is applied to nearly all component internals for flexible, scalable 
 
 ## Figma
 
-📐 [Open in Figma](https://www.figma.com/design/tHInl03N2hld011O7q9twJ/MobileDesignProject?node-id=0-1&t=UUUS2Rdv39DP1ghj-1)
+> Figma project link will be shared after submission — currently set to private.
 
 ## Tech Stack
 
