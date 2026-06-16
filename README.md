@@ -11,27 +11,6 @@ A mobile UI design project for a **supplement subscription app**, built entirely
 **Grid:** 4 columns · 24px gutter · 24px margin  
 **Color Palette:** [Wada Sanzo Colors — Combination #141](https://www.wada-sanzo-colors.com/combination/classic/141)
 
-## Screens
-
-The app flow consists of three screens: Login → Home → Detail.
-
-<p align="center">
-  <img src="screens/login-screen.jpg" width="230" alt="Login Screen" />
-  &nbsp;&nbsp;
-  <img src="screens/home-page.jpg" width="230" alt="Home Page" />
-  &nbsp;&nbsp;
-  <img src="screens/detail-page.jpg" width="230" alt="Detail Page" />
-</p>
-
-### Login Screen
-User entry point with email/password inputs and a Login button. Features the app logo and a diagonal stripe brand pattern.
-
-### Home Page
-Product listing with four supplement packages (Economic Box, Balanced Box, Intensive Routine, Luxurious Blend) displayed as interactive cards with product images, ingredients, pricing, and purchase buttons.
-
-### Detail Page
-Expanded view of a selected product showing a large product image, full ingredient list, product description, and purchase action.
-
 ## Design System
 
 A systematic design system was built before the screens, covering colors, typography, components, and grid specifications.
@@ -87,6 +66,27 @@ Auto Layout is applied to nearly all component internals for flexible, scalable 
 - **Inputs:** Horizontal AL for icon + placeholder + accessory alignment
 - **Cards:** AL for image, text, price, and button arrangement
 - **Page Frames:** Vertical AL on Login and Home main frames
+
+## Screens
+
+The app flow consists of three screens: Login → Home → Detail.
+
+<p align="center">
+  <img src="screens/login-screen.jpg" width="230" alt="Login Screen" />
+  &nbsp;&nbsp;
+  <img src="screens/home-page.jpg" width="230" alt="Home Page" />
+  &nbsp;&nbsp;
+  <img src="screens/detail-page.jpg" width="230" alt="Detail Page" />
+</p>
+
+### Login Screen
+User entry point with email/password inputs and a Login button. Features the app logo and a diagonal stripe brand pattern.
+
+### Home Page
+Product listing with four supplement packages (Economic Box, Balanced Box, Intensive Routine, Luxurious Blend) displayed as interactive cards with product images, ingredients, pricing, and purchase buttons.
+
+### Detail Page
+Expanded view of a selected product showing a large product image, full ingredient list, product description, and purchase action.
 
 ## Figma
 
