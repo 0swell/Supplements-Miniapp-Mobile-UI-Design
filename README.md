@@ -36,7 +36,9 @@ Expanded view of a selected product showing a large product image, full ingredie
 
 A systematic design system was built before the screens, covering colors, typography, components, and grid specifications.
 
-📄 [View Design System (PDF)](design-system/SystemDesign.pdf)
+<p align="center">
+  <img src="design-system/design-system.png" alt="Design System" />
+</p>
 
 ### Colors
 
