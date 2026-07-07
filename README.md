@@ -92,7 +92,7 @@ Expanded view of a selected product showing a large product image, full ingredie
 
 ## Figma
 
-> Figma project link will be shared after submission — currently set to private.
+🔗 [MobileDesignProject — Figma](https://www.figma.com/design/tHInl03N2hld011O7q9twJ/MobileDesignProject?node-id=0-1&t=QpFGJbO9DGVA0Fga-1)
 
 ## Tech Stack
 
