@@ -1,5 +1,7 @@
 # Supplements Mobile UI Design
 
+📅 **Başlangıç:** 17.05.2026 • **Bitiş:** 16.06.2026
+
 Mobile UI/UX Design — Design System, Auto Layout & Component-based Figma Project
 
 ## About
